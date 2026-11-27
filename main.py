@@ -9,9 +9,10 @@ have been a nap, and a printer that only cooperates on the days nobody
 needs it. Each detail is doing work: the inbox sets the scale, the
 meeting sets the waste, the printer sets the spite.
 
-The joke lands in the final two words, "One star", which reframes the
-whole sentence as a review and lets the reader hear the deadpan rating
-after the evidence has already been presented. The tone is quietly
+The review opens with its verdict, "One star", in the flat format of a
+real product review, so the evidence that follows reads as the case for
+the rating, and the closing "Would not attend again" lands as the driest
+possible summary of a day the writer is forced to attend every week. The tone is quietly
 furious rather than loud, which fits a Monday review - the writer is not
 shouting about the day, just filing the report and moving on, and that
 restraint is what makes the line repeatable to a coworker the next
@@ -22,7 +23,7 @@ happened on a Monday, and the rating is the punchline.
 import sys
 from pathlib import Path
 
-LINE = "Monday opened with 47 unread emails, a meeting that could have been a nap, and a printer that only works on days I don't need it. One star."
+LINE = "One star: 47 unread emails by 9:03, a standup that could have been a nap, and a printer that only works on days I don't need it. Would not attend again."
 DEFAULT_TARGET = Path("/output/entry.txt")
 
 
